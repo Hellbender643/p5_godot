@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bpq7r4vxvag1p"]
+
+[ext_resource type="Script" uid="uid://ded2neg4hdaop" path="res://examples/animation/rotating_square.gd" id="1_rotating"]
+
+[node name="RotatingSquare" type="Node2D"]
+script = ExtResource("1_rotating")

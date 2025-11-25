@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8frq9wzu8f0o"]
+
+[ext_resource type="Script" path="res://examples/shapes/custom_shape.gd" id="1_custom_shape"]
+
+[node name="CustomShape" type="Node2D"]
+script = ExtResource("1_custom_shape")

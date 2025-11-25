@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dheqr8vyu7e9n"]
+
+[ext_resource type="Script" path="res://examples/shapes/all_shapes.gd" id="1_all_shapes"]
+
+[node name="AllShapes" type="Node2D"]
+script = ExtResource("1_all_shapes")
